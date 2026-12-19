@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planner da Organização Financeira – Método das 6 Caixinhas</title>
+<meta name="claude:search" content="Funil de vendas em três camadas para o ebook Planner da Organização Financeira Completo, baseado no Método das 6 Caixinhas. O visitante responde a um quiz de 7 perguntas e é levado ao checkout. Visual escuro verde com frascos coloridos. Também chamado funil quiz, VSL e checkout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d2320;--bg2:#143029;--ink:#f6f1e7;--mut:#b4c2bb;--line:#ffffff1f;--g:#3e9c84;--b:#4a8cc9;--o:#e5783d;--y:#d9b228;--p:#8e78d0;--s:#8a9ba5;
+--cta:#e5783d;--ctaink:#1b0f08;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;min-height:100vh}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,"Times New Roman",serif;line-height:1.08;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(32px,7vw,54px);font-weight:800}h2{font-size:clamp(26px,5vw,38px);font-weight:800}h3{font-size:19px;font-weight:600}
+p{margin:0 0 1em}.mut{color:var(--mut)}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:4px;width:0;z-index:50;background:linear-gradient(90deg,var(--g),var(--y),var(--o));box-shadow:0 0 14px 2px #e5783d99;border-radius:0 4px 4px 0}
+.amb{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.amb i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.28;animation:drift 22s ease-in-out infinite alternate}
+.amb i:nth-child(1){background:var(--g);left:-14vmax;top:-10vmax}.amb i:nth-child(2){background:var(--o);right:-18vmax;top:32vh;animation-duration:28s;opacity:.2}.amb i:nth-child(3){background:var(--p);left:12vw;bottom:-24vmax;animation-duration:34s;opacity:.2}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:28px 20px 64px}
+.steps{display:flex;gap:8px;justify-content:center;margin:12px 0 28px;font-size:13px;font-weight:600;flex-wrap:wrap}
+.steps span{padding:6px 14px;border:1px solid var(--line);border-radius:99px;color:var(--mut);transition:.4s}
+.steps span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.steps span.done{color:var(--g);border-color:var(--g)}
+.layer{display:none}.layer.on{display:block;animation:in .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(24px)}}
+.hook{display:inline-block;font-size:14px;font-weight:700;color:var(--y);margin-bottom:14px}
+.center{text-align:center}
+.jars{display:flex;gap:clamp(6px,2vw,14px);justify-content:center;align-items:flex-end;margin:26px 0 8px}
+.jar{flex:1;max-width:84px;text-align:center;font-size:11px;font-weight:600;color:var(--mut);line-height:1.2}
+.jar b{display:block;position:relative;height:96px;border:3px solid var(--c);border-radius:14px 14px 18px 18px;margin-bottom:8px;overflow:hidden;background:#ffffff08}
+.jar b::before{content:"";position:absolute;left:18%;right:18%;top:-3px;height:7px;background:var(--c);border-radius:0 0 4px 4px}
+.jar u{position:absolute;left:0;right:0;bottom:0;height:var(--l,22%);background:var(--c);opacity:.75;transition:height 1s cubic-bezier(.3,.8,.3,1) calc(var(--i)*110ms)}
+.card{background:linear-gradient(160deg,#ffffff12,#ffffff06);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(6px);transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);border-color:#ffffff44;box-shadow:0 18px 40px -12px #000a,0 0 28px -6px var(--c,#e5783d)}
+.qmeta{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-bottom:10px}
+.qline{height:6px;background:#ffffff14;border-radius:9px;overflow:hidden;margin-bottom:22px}.qline i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--y));transition:width .5s}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#ffffff0c;border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin-bottom:10px;cursor:pointer;transition:.25s}
+.opt:hover,.opt:focus-visible{background:#ffffff1c;border-color:var(--y);transform:translateX(6px);outline:none}
+.opt.sel{background:var(--g);border-color:var(--g);color:#06140f;transform:scale(.99)}
+.qbox{animation:in .45s both}
+.btn{position:relative;overflow:hidden;display:inline-block;border:0;cursor:pointer;font:700 18px Figtree,sans-serif;text-decoration:none;text-align:center;color:var(--ctaink);background:var(--cta);padding:18px 34px;border-radius:14px;box-shadow:0 10px 30px -8px #e5783dcc;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 38px -8px #e5783dee}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#fff9,transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+@keyframes shine{0%,55%{left:-80%}100%{left:140%}}
+.pulse{animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #e5783daa,0 10px 30px -8px #e5783dcc}70%{box-shadow:0 0 0 20px #e5783d00,0 10px 30px -8px #e5783dcc}100%{box-shadow:0 0 0 0 #e5783d00,0 10px 30px -8px #e5783dcc}}
+.btn.block{display:block;width:100%}
+.spin{width:54px;height:54px;border:5px solid #ffffff22;border-top-color:var(--y);border-radius:50%;margin:20px auto;animation:rot 1s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+.vwrap{position:relative;max-width:360px;aspect-ratio:9/16;margin:18px auto;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 30px 60px -20px #000,0 0 50px -10px #3e9c8488}
+.vwrap video{width:100%;height:100%;object-fit:cover;display:block}
+.vph{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;padding:24px;text-align:center;color:var(--mut);font-size:15px}
+.snd{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:none;background:#000c;color:#fff;border:1px solid #fff5;border-radius:99px;padding:10px 18px;font:600 14px Figtree,sans-serif;cursor:pointer;animation:pulse 1.8s infinite}
+.warn{background:#d9b2281a;border:1px solid #d9b22866;color:#f1dc8a;border-radius:12px;padding:10px 14px;font-size:14px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0 32px}
+.grid .card{padding:18px}.grid .n{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--c);color:#0d2320;font:800 17px "Bricolage Grotesque",sans-serif;margin-bottom:10px}
+.grid p{margin:0;font-size:15px;color:var(--mut)}
+ul.ck{list-style:none;padding:0;margin:0}ul.ck li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line)}ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:800}
+.offer{text-align:center;border-color:#e5783d88;--c:#e5783d}
+.old{text-decoration:line-through;color:var(--mut)}.price{font:800 clamp(44px,12vw,68px)/1 "Bricolage Grotesque",sans-serif;margin:6px 0 16px}
+.timer{display:flex;gap:10px;justify-content:center;margin:10px 0 22px}
+.timer div{background:#00000055;border:1px solid var(--line);border-radius:12px;padding:10px 0;width:74px;font-size:12px;color:var(--mut)}
+.timer b{display:block;font:800 30px "Bricolage Grotesque",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.timer b.tick{animation:tick .35s}@keyframes tick{40%{transform:translateY(-6px) scale(1.15);color:var(--y)}}
+details{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:#ffffff08;transition:.3s}
+details:hover{border-color:#ffffff44}details[open]{background:#ffffff12}
+summary{cursor:pointer;padding:16px 50px 16px 18px;font-weight:600;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--y);transition:transform .35s}
+details[open] summary::after{transform:translateY(-50%) rotate(135deg)}
+details p{padding:0 18px 16px;margin:0;color:var(--mut);animation:in .4s}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*100ms)}.rv.in{opacity:1;transform:none}
+.fine{font-size:12.5px;color:var(--mut);text-align:center;margin-top:30px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="amb"><i></i><i></i><i></i></div>
+<div class="wrap">
+<!-- CAMADA 1: QUIZ -->
+<section class="layer on" id="L1">
+ <div class="center">
+  <span class="hook">Pare de rolar: o seu salário não é pouco demais.</span>
+  <h1>Conhece o Planner da Organização Financeira Completo! Com tabelas prontas, 
+    controlo de despesas e o Método das 6 Caixinhas</h1>
+  <p class="mut">Responda 7 perguntas rápidas e descubra o detalhe do app do seu banco que quase ninguém usa a seu favor.</p>
+ </div>
+ <div class="jars" id="jars"></div>
+ <div class="card" id="quiz" style="--c:#d9b228"></div>
+</section>
+
+</div>
+
+<script>
+/* ===== CONFIGURAÇÃO: edite aqui ===== */
+var C={checkoutUrl:"https://pay.hotmart.com/V109044369P?checkoutMode=10"};
+/* ===================================== */
+var $=function(s){return document.querySelector(s)};
+var Q=[
+["Quando o salário cai, o que acontece primeiro?",["Pago as contas e vejo o que sobra","Gasto sem controle e só vejo depois","Separo uma parte para mim antes de gastar"]],
+["O dinheiro costuma acabar…",["Antes do fim do mês","Bem no fim do mês","Dura até o fim e ainda sobra"]],
+["Quanto você tem guardado para emergências?",["Nada","Menos de 1 mês de contas","1 mês ou mais"]],
+["Como é a sua relação com o cartão de crédito?",["A fatura me assusta","Às vezes aperta","Pago tranquilo ou não uso"]],
+["Você sabe quanto gasta por mês com mercado e casa?",["Não faço ideia","Faço uma estimativa","Sei o valor certo"]],
+["Já tentou se organizar com planilha ou app e largou?",["Sim, várias vezes","Uma vez","Nunca tentei"]],
+["Testaria um método de 10 minutos por mês, no dia do pagamento?",["Sim, quero ver","Talvez","Preciso conhecer melhor"]]];
+var names=["Eu Primeiro","Contas Fixas","Mercado e Casa","Imprevistos","Pessoal e Lazer","Fatura"],
+cols=["#3e9c84","#4a8cc9","#e5783d","#d9b228","#8e78d0","#8a9ba5"],
+desc=["Recebe antes de qualquer gasto e não se mexe.","Aluguel, luz, água e parcelas separados do mês.","Comida e limpeza, uma parte por semana.","O gasto que ninguém previu.","O que é seu para aproveitar, sem culpa.","O cartão sempre pago antes do vencimento."];
+var jh="",bh="";
+names.forEach(function(n,i){jh+='<div class="jar" style="--c:'+cols[i]+';--i:'+i+'"><b><u></u></b>'+n+'</div>';
+bh+='<div class="card rv" style="--c:'+cols[i]+';--i:'+i+'"><div class="n">'+(i+1)+'</div><h3>'+n+'</h3><p>'+desc[i]+'</p></div>'});
+$("#jars").innerHTML=jh;
+function fill(p){document.querySelectorAll(".jar u").forEach(function(u){u.style.setProperty("--l",(22+p*70)+"%")})}
+fill(0);
+
+/* checkout */
+function go(){location.href=C.checkoutUrl}
+
+/* quiz */
+var qi=0;
+function ask(){
+ var d=Q[qi],h='<div class="qbox"><div class="qmeta"><span>Pergunta '+(qi+1)+' de 7</span><span>'+Math.round(qi/7*100)+'%</span></div><div class="qline"><i style="width:'+(qi/7*100)+'%"></i></div><h3 style="font-size:22px">'+d[0]+'</h3>';
+ d[1].forEach(function(o,k){h+='<button class="opt" data-k="'+k+'">'+o+'</button>'});
+ $("#quiz").innerHTML=h+'</div>';
+ fill(qi/7);
+ document.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){b.classList.add("sel");document.querySelectorAll(".opt").forEach(function(x){x.disabled=true});
+  setTimeout(function(){qi++;qi<7?ask():calc()},380)}});
+ var q=$(".qline i");requestAnimationFrame(function(){requestAnimationFrame(function(){q.style.width=((qi+.0)/7*100)+"%"})});
+}
+function calc(){
+ fill(1);
+ var t=["Lendo as suas respostas…","Procurando onde o dinheiro escapa…","Montando o seu mapa de caixinhas…"],i=0;
+ $("#quiz").innerHTML='<div class="center qbox"><div class="spin"></div><h3 id="ct">'+t[0]+'</h3></div>';
+ var iv=setInterval(function(){i++;if(i<t.length)$("#ct").textContent=t[i];else{clearInterval(iv);result()}},1200);
+}
+function result(){
+ $("#quiz").innerHTML='<div class="center qbox"><h2 style="font-size:28px">Pronto: o seu dinheiro precisa de um destino antes de ser gasto.</h2><p class="mut">As suas respostas mostram onde o salário costuma escapar. O método das 6 caixinhas usa só o app do seu banco e está liberado para você agora.</p><div class="warn" style="margin-bottom:18px">⚠ Esta página pode sair do ar a qualquer momento.</div><button class="btn pulse" id="go2">Liberar o meu planner</button></div>';
+ $("#go2").onclick=go;
+}
+ask();
+
+/* scroll progress */
+function sp(){var h=document.documentElement.scrollHeight-innerHeight;$("#bar").style.width=(h>0?scrollY/h*100:0)+"%"}
+addEventListener("scroll",sp,{passive:true});addEventListener("resize",sp);
+</script>
+</body>
+</html>
